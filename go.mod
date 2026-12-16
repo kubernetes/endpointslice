@@ -9,10 +9,10 @@ godebug default=go1.27
 require (
 	github.com/google/go-cmp v0.7.0
 	github.com/stretchr/testify v1.12.1
-	k8s.io/api v0.0.0-20261208212703-2a1df66fd425
-	k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539
-	k8s.io/client-go v0.0.0-20261208214400-164b198e2d65
-	k8s.io/component-base v0.0.0-20261208225412-e4ce34760240
+	k8s.io/api v0.0.0-20261216214329-b72508afbf07
+	k8s.io/apimachinery v0.0.0-20261216213843-36de116a7bd4
+	k8s.io/client-go v0.0.0-20261216214934-c5caab63b99d
+	k8s.io/component-base v0.0.0-20261216220524-b5fb531377b3
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
